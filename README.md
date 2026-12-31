@@ -1,4 +1,4 @@
-# Hi, I'm Lianghui Ye
+# Hi, I'm Ye Lianghui
 
 I'm a data science student interested in how people use model predictions. I build tools that let users check the evidence behind a result and decide what to do next.
 
